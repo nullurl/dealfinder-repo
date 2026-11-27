@@ -1,7 +1,8 @@
 # Bargain Radar — a real Black Friday deal finder
 
-[![make.fun](https://make.fun/nullurl/dealfinder-repo/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun](https://make.fun/nullurl/dealfinder-repo/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/nullurl/dealfinder-repo/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/nullurl/dealfinder-repo/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A working deal finder for Black Friday &amp; Cyber Monday 2026: 18 verified
 deals across 8 categories, each with its product, store, sale price, usual
